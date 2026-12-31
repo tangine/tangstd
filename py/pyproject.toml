@@ -7,7 +7,8 @@ name = "tangstd"
 version = "1.0.2"
 description = "TANGDOWN standard function packages for Python, built on the tangine engine"
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
 dependencies = [
     # 개발 중에는 로컬 tangine/py 포트를 참조한다(배포용 의존 방식은 미정).
     "tangine @ {root:parent:parent:uri}/tangine/py",

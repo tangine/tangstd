@@ -130,4 +130,4 @@ TANGDOWN 사안마다 주장 하나를 평가합니다. [공통 업무 예제](.
 
 ## 라이선스
 
-MIT. [`LICENSE`](LICENSE)를 참조하세요.
+MITNC-1.1. [`LICENSE`](LICENSE)를 참조하세요.

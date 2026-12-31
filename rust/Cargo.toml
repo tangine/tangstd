@@ -3,7 +3,7 @@ name = "tangstd"
 version = "1.0.2"
 edition = "2021"
 description = "TANGDOWN standard rule/do function packages on the tangine engine (Rust port)"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/tangine/tangstd"
 readme = "README.md"
 

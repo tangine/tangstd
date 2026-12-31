@@ -73,4 +73,4 @@ Go와 같은 함수 계약을 사용합니다.
 
 ## 라이선스
 
-MIT. [LICENSE](LICENSE)를 참고하세요.
+MITNC-1.1. [LICENSE](LICENSE)를 참고하세요.

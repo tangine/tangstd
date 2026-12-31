@@ -67,4 +67,4 @@ expression.Funcs["IsEmpty"].fn is expression.is_empty  # True
 
 ## 라이선스
 
-MIT. [`LICENSE`](LICENSE)와 [`NOTICE`](NOTICE)를 참고하세요.
+MITNC-1.1. [`LICENSE`](LICENSE)와 [`NOTICE`](NOTICE)를 참고하세요.

@@ -1,7 +1,7 @@
 # tangstd
 
 [![version](https://img.shields.io/badge/version-v1.0.2-blue)](https://github.com/tangine/tangstd/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-yellow)](LICENSE)
 
 [한국어 문서](README.ko.md)
 
@@ -89,4 +89,4 @@ Go 패키지는 데이터베이스에 직접 접근하지 않는다. 데이터 �
 
 ## 라이선스
 
-[MIT](LICENSE) · [NOTICE](NOTICE) · [Python notices](py/NOTICE)
+[MITNC-1.1](LICENSE) · [NOTICE](NOTICE) · [Python notices](py/NOTICE)
